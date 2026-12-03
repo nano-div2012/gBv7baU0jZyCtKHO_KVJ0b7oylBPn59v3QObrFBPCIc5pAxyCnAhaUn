@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "FX MUSIC PLAYER",
+  "packageName": "com.web2apk.fxmusicplayernfv0",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "video",
+    "audio",
+    "file_manager",
+    "bluetooth",
+    "wake_lock"
+  ]
 }
